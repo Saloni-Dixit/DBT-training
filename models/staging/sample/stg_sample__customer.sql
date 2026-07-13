@@ -8,6 +8,7 @@ source as (
 
 renamed as (
 
+
     select
         c_custkey,
         c_name,
